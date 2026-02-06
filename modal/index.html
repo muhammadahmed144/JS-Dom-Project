@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>modal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="container">
+  <button class="openBtn" onclick="modalOpenHandler()">Open Modal</button>
+
+  <div class="modal" id="modal">
+    <div class="img-icon">
+  <img src="https://kanebridgenewsme.com/application/assets/2024/11/BMW-M5-in-saudi-arabia.webp" alt="">
+  <i class="fa-solid fa-xmark" onclick="imgCloseHandler()"></i>
+    </div>
+  <p>The car in the image is the 2025 BMW M5. It is a high-performance model of the BMW 5 Series which comes with plug-in hybrid (PHEV) technology.</p>
+    <button onclick="modalCloseHandler()">Close</button>
+  </div>
+</div>
+
+    <script src="app.js"></script>
+</body>
+</html>
